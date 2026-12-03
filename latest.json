@@ -1,11 +1,11 @@
 {
-  "version": "0.7.2",
-  "notes": "Sky: click to make chains (C) and hierarchy (H), vault star in the middle, comets and a solar system. Mastery checks with a strict senior-engineer bar. Obsidian-style backlinks panel with linked and unlinked mentions. Removes the old Constellation app on install.",
-  "pub_date": "2026-12-03T16:32:45.599Z",
+  "version": "0.8.0",
+  "notes": "Drag notes in the sidebar to nest them (sets the sky hierarchy). Cleaner, consistent UI. One launcher (Ctrl+O notes, Ctrl+P actions). Note panel with Backlinks, Outgoing, Outline and Properties (Ctrl+Shift+B). Hover previews. Split and merge notes, templates, daily study log, review shuffle, pins, note history snapshots, word count, search filters.",
+  "pub_date": "2026-12-03T17:34:07.144Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODI1TUFmc3VYMGtBWGxTOTBOL1ppdXRENU9QWnNMT1NwZkxPSEZEcWk2cUxOcmxiS1FrRW5oK3IxMjZZM0FTQ3l4cU1pK3ZrZVUwN3pqN2plaXMreHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE1NTYxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC43LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yCmIvUGdUclk1Uk5nRkdoMzJGTDR0aDVKRnZPMC9OUmtyNXppQ0tLM1FPZmtkTFFCOTNHNFA0OEUzeDlsOEVVQnVEdEtNdVlTSngzZGNzZEtRTWt1M0JBPT0K",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.7.2/Ovation.Studio_0.7.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODlaQmhNak9RczB6VUFuZGhiUVNVY0h1cUdxcDVQYllQdFdLeFIrS2hwVkdIUHZJdTRhVDFGSkl5akdydEQ0M2lHY2IyWHlTbUNhNk9NWUxFRnZzSlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE5MjM4CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4wCmYrWnJQWjVGVXUwU0tOcGYrY0xQWHJBQ3hOQTdWRmFaWi9ITktYWks5dHVzVHdKcWFrbmlrekVQWVVMclllNE5xZnBwN0hialhlaWZsbzQ4OVI1ZUNRPT0K",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.8.0/Ovation.Studio_0.8.0_x64-setup.exe"
     }
   }
 }
