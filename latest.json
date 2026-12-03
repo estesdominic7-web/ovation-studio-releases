@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "Constellation 2.0: because-chains with junction arrows, colored cluster clouds, zoom labels, vertical and radial depth layouts, star cards, chains list and sky settings.",
-  "pub_date": "2026-12-03T14:08:47.933Z",
+  "version": "0.6.0",
+  "notes": "Learn and Practice sessions: probe what you know, accept a plan, learn one step at a time with predictions and checks, and turn what you learned into idea stars. Practice gives problems with small hints.",
+  "pub_date": "2026-12-03T14:28:45.034Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODhOaXRaVnIvaCtnMWNER3laZE4yTVNNcjNMalJNY0hqYXh4aUFxNTMyUmEvUDFNcnAwQmhzM1hua1J6cEgyVXk5S1l4ZGtEUXBQQ3JEUnhJVmgwSmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA2OTE5CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCmtOR2VLNnJ3OU9uamZmOCtyRFF5N1VTR2JHU3JpZi9kSWxzeVluU1dHT0xzcTZjQU5DUmYrb3VaVGVKUTc0dGI2R01BZmtVbWQ3RlBtdnFjanNxdkJnPT0K",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.5.0/Ovation.Studio_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODVGdVRDRkxSaFlJQVUrYmNqaEY5dFhqUk40UVFvcW9CU1JqcjJaT2RPYURDMmRvcHdoMkpvU3ppeVlSNFkwMVBwRXZ2aWlSdXZRdUt3TENoZE9TTEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4MTE3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCnY4QTBQT09Ia1BlNDlKTzZMa3hOYk03UnptWjZON2pQTS9zMEpsbVphaVJBQUpnYUpUZ0ZoNUEvUTZwWUYzbXB5VEJwcG11SXVXN3NkMURzQURPekJBPT0K",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.6.0/Ovation.Studio_0.6.0_x64-setup.exe"
     }
   }
 }
