@@ -1,11 +1,11 @@
 {
-  "version": "0.13.2",
-  "notes": "Typing cursor now the browser's own, in the text colour. Stars never dim. Parent stars show only their level rings. Top-left mark is white.",
-  "pub_date": "2026-12-04T22:59:05.237Z",
+  "version": "0.13.3",
+  "notes": "Stars never fade: no chain fade, no spawn dimming.",
+  "pub_date": "2026-12-04T23:26:30.877Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODdTY0lPOHVlTEpyQk8vYmZPcEpCQ2pIZmEzcTdBSzQrVDN6aUl4K2dQd3JFL00rVm4xbitKWk14cmx0NnpyNTF2aXN2TERlV1FKb2VZbTMvMTJ4V0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI1MTQ0CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMy4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEzLjIKK3pLamREQzJJVVhWWCt2TS9FYWN1dWZrWVlLOXpaclRYVE05VmJ4Z0ZvOVZwVXFsNnpZWmZ6SVdvS1FwbFdhS09QTnBXcVlCeU1hYWY0RGIwMjFEQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.13.2/Ovation.Studio_0.13.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODU0UFlRajkzTGU0NEZlU05VMm5jV3FDbVNSblVRWklETnpqUDhvSEdQSGpYbkt0Z1NOeFYxTi8yRFVwSGZmcXJGeXJ3MWpVVGdUMERjbzFWQ002ZUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI2NzkwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEzLjMKbGpzZlBXRytFZTMwa1JEZGJNd0JaUkNxWW95eFowN1ZaVFdxVEVDSzFuUFhnSyt6LzVtM01xTmJua0h1UFZ3Y0xrMkZTeGVZSGpza3hBZTNmRExyQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.13.3/Ovation.Studio_0.13.3_x64-setup.exe"
     }
   }
 }
