@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "Obsidian-style shell: opening screen, vault profile, settings window, Help, status bar, mastery animations",
-  "pub_date": "2026-12-04T03:56:14.867Z",
+  "version": "0.10.0",
+  "notes": "Note tabs, paste and generate images, mastery ring in the status bar, no hub star, spinning planets, alignment fixes",
+  "pub_date": "2026-12-04T13:36:22.111Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODFwZHY3ellTanhoMHgxZXRjT25YQTJrMWgzZWtGZjBOOVYzWE53Nnh2Vk82VzhjS1dzeFJIaFJTMTJPY1BqclA4bVg0emc4emtqcG0vTytMTWtxTXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2NTcxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS4wCkZqTzhNQlFMa1B1R2locXB6aFBBOFE1SGZWZGgyQjZwMW5UT2V4TW52N3JTY2hkMHZxQ1Y1N2VMTTYydG5lR0xBNi9ZSC92SDVheXBlM09GZ3ZJa0FBPT0K",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.9.0/Ovation.Studio_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODdOakt1VEU0QW9BWW4xd2dqNHNWZXI4ekp5ZStGbXk5U2NCcWoxZWdHMWpTN0VBNm14UkFNcVJXVTZNakxjblRNQU5uTGhVK2NDMGw2VUFOeW56TkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxMzczCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwLjAKUmtPbE0zVTVlc0NSV2ZLMnk5RmdIbW9aSFZSMk91dVJsWmNGYVBOWWZnc0c4endUMFVMM3NYbUp1ckNzNzZvV29tK3Y4TXIyY0lIOWtDRW1NbmY5QlE9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.10.0/Ovation.Studio_0.10.0_x64-setup.exe"
     }
   }
 }
