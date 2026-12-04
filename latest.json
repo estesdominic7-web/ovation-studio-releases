@@ -1,11 +1,11 @@
 {
-  "version": "0.11.3",
-  "notes": "Black and light themes only. No purple, no gradients. White text, caret and buttons; blue links. Removed the cross flares and falling debris from the sky.",
-  "pub_date": "2026-12-04T18:55:37.326Z",
+  "version": "0.11.4",
+  "notes": "Every note name shows in the sky. Empty-tab buttons are always white.",
+  "pub_date": "2026-12-04T19:16:12.466Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOCtUWGVkZmF2L2RzYWNyQVp4ZFl3M2VnUHlPbU85c1FsQXJBL1pQeHp4S3Y3Qkdka010MXpvZndFY05OOEM0WFpmMnkrbnZNMGFFQTFueCtQTFZwSVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEwNTE1CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjMKam5JZFpwVmtxNDYvOFkzN3YxZloxUXBOZkMwRFNVbUZvWHBhdG9GUDliV20vc1h0R3JDTkw0K29CUWx3ZnhXWlk4aTYrbGV5MHEvNDk4VHVyVGtUQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.11.3/Ovation.Studio_0.11.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOHgzYXA2dHdZSU5NNGVFM1RWWmZ1OUtkd3JNVW43eHZkVllzZnR3Ynh2U0Jld0lIQ0ZNa3BpY3B2a3FxZmxlWVBhWERONlc3cXhybjhrTXpiTUF4MWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDExNzcyCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjQKd0tGcVR0dUNLWjFqSmpwVXI3SHgyRjlTNXBJNTRkVXV6VFJZa1lxUWJmckJpNDhMNUxJSm5wbTV1RjZBUTFEbVkxVHJJWkpkamhlY0FSNERpNjA2Qnc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.11.4/Ovation.Studio_0.11.4_x64-setup.exe"
     }
   }
 }
