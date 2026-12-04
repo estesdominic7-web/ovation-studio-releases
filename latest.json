@@ -1,11 +1,11 @@
 {
-  "version": "0.10.1",
-  "notes": "Constellation as a tab, star clicks open note tabs, image right-click menu (resize, AI upscale, regenerate), steady text cursor, Haiku or Opus model choice",
-  "pub_date": "2026-12-04T14:51:30.417Z",
+  "version": "0.11.0",
+  "notes": "Quiz, Learn, exam and practice cards are now generated through OpenUI (with a Claude key, Quiz me writes a mixed set from your note). Typing, the launcher and the sky are about twice as fast in big vaults. 15 bugs fixed, including edits lost when the app reloaded mid-save and a note being overwritten when another app changed it.",
+  "pub_date": "2026-12-04T17:05:20.112Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOC9MZFliVThNSm9CeTRiNUFaTnJhaklYTFRKSzVOZzZtdkV6bHpONnF6NEdmNlpWRFV3ZFg3bysrWUtpd0dUYmNzRUpQblVDUlNhcXpOcWdRRWhMQndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk1ODgzCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwLjEKSDNkLzA2dHpqUG1aTUM5TkFjMERZemUyOUlTNnh5L3g2Y0ZxcnpoTEl4a1J2TDQ1cTdjNEZSWitxa24xOC91OFoySURvVjVUY1ZDcHIyNXRTSkkzQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.10.1/Ovation.Studio_0.10.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODRvYVozZWZmNlNENXd1dkFySTJtK01SenZJS2VNbS83THNOY3BTcll6NjcwaXNaRXhQTVVka3A1TmFYaHk3ai9qUDJlVk5pYkE5Y2FtWklCSzNuNlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAzOTEwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjAKUUZDWURJSzRwZ1p1ZTNKY1BOVVBLVFVMZnNwTUtCV1VwcHNBdjRnRWw2UEtacjdoc2VTYnNkdlBiNDFFVURzYkQ5cStwQ0xVNExQS1ZNQjd3WVI5RFE9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.11.0/Ovation.Studio_0.11.0_x64-setup.exe"
     }
   }
 }
