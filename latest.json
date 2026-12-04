@@ -1,11 +1,11 @@
 {
-  "version": "0.8.2",
-  "notes": "Live-preview writing: styled bold, headings and links with the symbols hidden. Formatting keys and a selection bar. Ctrl+K to link a note. Properties hidden from the note. No word count. Stars sway; planets orbit at their real relative speeds.",
-  "pub_date": "2026-12-03T23:11:47.792Z",
+  "version": "0.8.3",
+  "notes": "Obsidian-style left ribbon and file explorer (sort, reveal, collapse all, guide lines, vault row). Today/Shuffle/Template buttons removed. Obsidian's animation timings: instant dialogs and menus, quick fades, tooltip pop, toast slide.",
+  "pub_date": "2026-12-04T01:32:35.629Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOHdmTm8xeGdqSmFSeTFBNllEZVA3N0FueVRMSGNnc25KenpiWGVFb3RkbW1RblU4eTFHbzVZSTBYOVVBNXlOdTFvdGNKR2crTWxpVm5aTDU3enZWTlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM5NDk4CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC44LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4yCnFJTDZkZHl6eW5YTzVCajA2b2hRSmhTbU5DYTNHREV1QkNaRWQreXQ4RG5hMGhmblNGR0VySDQ4b3pXdjhFV3hmT1hpcFdvaVpiOHJBRFZBb1FEN0JRPT0K",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.8.2/Ovation.Studio_0.8.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODA3NE9COEpRQ3J1SFBxUEk3dCtKT0ZQWDFPK3o5RjhoakxOMnFaTCt5b2RrMnZNT1pJQkdocGllanE1M0hERTZQTzRxbWgzTStSRGlGbGZzMDdWSWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ3OTQ4CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC44LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4zCmhqOGQyR0MySTQzL3p2NVVUNlRiN3pUSmF1akRvR250VVpRVldPc05RSlgvVjk1K2V6QjVLTVR5ZE8wRVI0M09ZM1lPRHlhQ3pTbmUxMThGTUYxc0FBPT0K",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.8.3/Ovation.Studio_0.8.3_x64-setup.exe"
     }
   }
 }
