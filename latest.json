@@ -1,11 +1,11 @@
 {
-  "version": "0.11.5",
-  "notes": "Sky names cut after 9 characters with an ellipsis and are 5% bigger.",
-  "pub_date": "2026-12-04T19:26:23.877Z",
+  "version": "0.12.0",
+  "notes": "Rings on parent stars (one per level above), bigger with more rings, no random darkening. Back: tutor, teach-back, 3-level explain, memory filter.",
+  "pub_date": "2026-12-04T20:06:08.116Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODZBV2d6S1liWHBzRlNvL0t0S2xrM3J1SHhQU0ZmbHdGbk8xWlZDSTd0NzJUblhRRGFhcy9WejFlR29WcXV6azdUL09XTnhFaDVDU2h0Mm5seElPREEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDEyMzgzCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjUKWnhYU1dVMjJaelNGVXNPQnlPcGFrR2tOaU9GSCtKUElKZzFkYkQwdXBFVDk5cUtSc3hmN3FkelB5dGNhNkxqS2VEbkJFc2czYUEzS0lVTFkrYW4yQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.11.5/Ovation.Studio_0.11.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODU0WkNrZVN4ZzBIVWIxc0hibVFVeWVBK2RTRUt5UDJIYjM0TVMrdVlhV1lITEVKcDU1TXB1YTFLcUR5MmZmdWlRSGtQQzl5cURIMURNK09jRVBHU3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE0NzY3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyLjAKb042R2ZJejdMTWhFcTgrWitVejl6cmVnakJ2d1ZXYTlPMU0vcittNmZjZ3hBNjhqaytVSGZpam91akNYVzN1bWpLRDUxejc1UHBDcURwc0o0TlI4Q3c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.12.0/Ovation.Studio_0.12.0_x64-setup.exe"
     }
   }
 }
