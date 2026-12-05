@@ -1,11 +1,11 @@
 {
-  "version": "0.14.0",
-  "notes": "Learn session is a left pane beside your notes; new stage rail, clean plan tree, redesigned quiz cards.",
-  "pub_date": "2026-12-05T04:12:41.328Z",
+  "version": "0.14.1",
+  "notes": "Every star and link drawn at full brightness (pixel-tested); stage names always visible; plan box shows before the plan exists.",
+  "pub_date": "2026-12-05T04:32:14.714Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODM3Rm51bERwRjdvV3FQbDIrS0NQOXk4STA3MXlsZzQvWU1Gd2REcS9qbll3dkxXUDJCaTkxTGczRmFTNXkvbjV2TDE5YjZTZTVLV2toeEV6bjV2bGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQzOTYxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjAKQXorTno2MUttN290M0ZESDRDOStIRUdIVFlwazFLeVVKSVZnZTgxSCtxZmZWNVBwRzRNMk9ITnBaRjltVTBGMWtGMFhhV2tScWVzSFZDV09Bd29IQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.14.0/Ovation.Studio_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOCtlS0dUVUJlQm9Cbm5BV01VYXcrd0NKRzZZekpFTWdjVC9RaElydnkwMWtDei9sWEExYitXdmdtRDJ3RlZzZGxRS1MxZnNzVFk1K3BUQXVzb1ozSGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ1MTM0CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjEKRXVxRlVwcWM5bXdoZXBYNzdXc0Z6VW5RMTV3dkdNUW1aRlc2eWFjMkRUWjJHdm15WmxWSHRZd3hHMWc3Q0t4OVBER1pDbUoxMk95c2VpV3JDRGIxRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.14.1/Ovation.Studio_0.14.1_x64-setup.exe"
     }
   }
 }
