@@ -1,11 +1,11 @@
 {
-  "version": "0.14.3",
-  "notes": "Misty subject clouds are back: each subject (a note with child notes) gets a cloud with its name in the middle. Click a cloud to zoom into it; right-click it to change its colour.",
-  "pub_date": "2026-12-08T02:38:37.961Z",
+  "version": "0.14.4",
+  "notes": "Subject clouds are smaller and mistier, and the note names inside a cloud stay hidden until you click into that subject.",
+  "pub_date": "2026-12-08T05:34:16.298Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODlDbGhYZnhSOXVGMDlwVWUzRmZaaEFDaHp5Qnd3Q01KUkdmZ2pzSGFqSXh5aWgyTjBYWlFUV2M2TGhPSTNtenp1MGRYVlEvWTVVbFpyTVdDWlUwblFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk3NTEzCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjMKNUxNTkhMWk1JRmpvYXZ0ZWFCZzZXd3B1eno2UHZPZXhpdEk1N1dGVGtFc2YvOUI3NzJyMUNQUy8vNURSMkptd0pTQnJsL1VOUURrb0huK010OFRBQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.14.3/Ovation.Studio_0.14.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODRSb1ZneDU2Z2FGMUtDUFgzUVdKcXIzS2RvaFJzSWJUZFI4UzRDWWZsRXFRMlQ4bGthUUFNbjlWemRBOWdoNWpMaUlWY09yVitZWUVJelBvVExURndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4MDU2CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjQKa0hQSVFJeEMyUFRKcTRIKzBHT2g1WEJpMWVLMHdrUzc5dERTcFQrTXhPaTVaQVI2RUloaFNaRVNpTG9tcVJENmVVcnVlQ2RlZ08xb0ZudEN0djh4Q3c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.14.4/Ovation.Studio_0.14.4_x64-setup.exe"
     }
   }
 }
