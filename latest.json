@@ -1,11 +1,11 @@
 {
-  "version": "0.14.2",
-  "notes": "A saved accent that is invisible on the theme (black on black) is ignored: fixes the dark star, black cursor and buttons.",
-  "pub_date": "2026-12-05T04:56:44.820Z",
+  "version": "0.14.3",
+  "notes": "Misty subject clouds are back: each subject (a note with child notes) gets a cloud with its name in the middle. Click a cloud to zoom into it; right-click it to change its colour.",
+  "pub_date": "2026-12-08T02:38:37.961Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODk1N3NLV1FOL3ljZUJKZUl0a2hrV3BsT0hnNUlvcytTSnpYV1dNVlg4NmVlQVlveTBtT0RKbGVTQ1c3ODU2NDZLbVd4Qi93ZVNhMUNNcTdRTFRZR0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ2NjA0CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjIKUTFGNXVuNXkvaUN4VTkrbm9qZFBEdDN3dzRhY1hqLzJEelVPWGNvbmlEdHI0OUM2VFNMbXJPaFN4SnhWNnc1czR2aVNVOVltbG9LZUZFOGJYWE9JRGc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.14.2/Ovation.Studio_0.14.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODlDbGhYZnhSOXVGMDlwVWUzRmZaaEFDaHp5Qnd3Q01KUkdmZ2pzSGFqSXh5aWgyTjBYWlFUV2M2TGhPSTNtenp1MGRYVlEvWTVVbFpyTVdDWlUwblFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk3NTEzCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjMKNUxNTkhMWk1JRmpvYXZ0ZWFCZzZXd3B1eno2UHZPZXhpdEk1N1dGVGtFc2YvOUI3NzJyMUNQUy8vNURSMkptd0pTQnJsL1VOUURrb0huK010OFRBQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.14.3/Ovation.Studio_0.14.3_x64-setup.exe"
     }
   }
 }
