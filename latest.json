@@ -1,11 +1,11 @@
 {
-  "version": "0.18.1",
-  "notes": "Sky: a swirling galaxy replaces the solar system, real star colours, curved lines, smoother star dragging, bigger sub-notes, no rings.",
-  "pub_date": "2026-12-09T20:01:05.131Z",
+  "version": "0.19.0",
+  "notes": "Research: Add a source (Ctrl+Shift+S). Write the source in your own words first, then Claude pulls out its question, method, findings and limitations, each with a sentence checked to be in the source, marks what your summary missed, and turns the key ideas into linked notes that go into Review.",
+  "pub_date": "2026-12-09T23:01:50.860Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODdNZnpnRlhidmdLbXVjZnEwUHQxR0tNVUFmZUJYU2hHWVc5a1FqZjcyYzRpR0R0enJ6RHQ1b2xWQzZaaDFydlNFSGJCcmdQaERhWFBMVXZBdlc2MFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ2NDY0CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4LjEKWGM3VDF5QzMrMEhrTTY3dTMrRkVQWXFnQXJKcC9CTjRLdFJpRWlzUXJQRFU5NG5ETy9QQWw1QlVVSGUrZ3c5MEFtaGd1MXV5dDlvbFMrNU14S0orQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.18.1/Ovation.Studio_0.18.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOHhyM29vNFIyekc1K3NqbVRYalRtSDVsd0tPSkpyNmp6cVhSL2hMd1FLTFAzdEV1N29yVC9SQSsycE9FdU03N2JSdTR1RlVnejZrTkU5WG1udUc2dXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU3MzA1CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE5LjAKc0ljcmRCZDgvM0ptOGhSL0lWZVJoQVlaQXlPSjd4bE03aUROUFduTHVlcS9xNk1qcXdqQWE2ckxNQjhYSENRSUlwU0prc3FtYkxvbUlzUlEwS0ZRQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.19.0/Ovation.Studio_0.19.0_x64-setup.exe"
     }
   }
 }
