@@ -1,11 +1,11 @@
 {
-  "version": "0.16.0",
-  "notes": "Study gets a full loop: what Learn teaches now comes back for review, one Review button on Learn home, practice results move each note's schedule, a Second pass for what you missed, and a quick recall before you continue a session on a new day. Plus solid panels, press and hover feedback, a starfield, Path and This session rails, a dashboard and a richer Done screen.",
-  "pub_date": "2026-12-09T04:04:20.050Z",
+  "version": "0.17.0",
+  "notes": "Subject stars sit in the middle of their clouds, much bigger, with the name on them; lighter clouds around child notes; right-click a note in the list to colour its subject; new Learn home with one-click topics from your notes.",
+  "pub_date": "2026-12-09T04:47:56.336Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOCtBV1pPSUlaRCtqbmVOb1pwaXIzMk1lTUJZaHE3L2dKZGo5L2RFYkxzbEU5VDVNYjdyL2VaZDBua2NWNEFOeWJqS3VNdktiL3U1UWlrQ3RpOVJIdXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg5MDU5CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2LjAKZ3YxZktlNmFPamhod1Bya3JycDUrdHpTVTltcnRYdkVoRTFZemY3K3V1L2V3ZXA4ZnBsbHRUd3d4aVZtQ3hKdnd2Ym1qazZyVTlwZnJONDBibVRGQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.16.0/Ovation.Studio_0.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODlwTEZQd2JGWHZsWFFiZ3lFM3BvMlNreTJMNFRXM1hQc2xFVlVZT0JONmlSakpXQXc1eGVxYWlWSGxEdHd1RFpxWFhBYVlnb0ZqM2d4TmV0d0dXTXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkxNjcyCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE3LjAKdzI3TE9tekhHUmQ0eEJ4WE5NbzJDL2g2bDZucG5LUEJsYmpDK1lNVDBtMTBuRXZqcm55c283ckpjZXhFUFZxcUhGRE02MTN0QmswS0UwTy9UQXpyQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.17.0/Ovation.Studio_0.17.0_x64-setup.exe"
     }
   }
 }
