@@ -1,10 +1,10 @@
 {
   "version": "0.16.0",
-  "notes": "Study screens filled in: a starry backdrop, a Path rail and a This session rail (accuracy ring, clock, calibration, key terms, your notes) beside every session, a Learn dashboard (streak, stats, activity, due notes, progress cards), and a Done screen with a ring, stat tiles, a constellation of the ideas you learned and a calibration chart.",
-  "pub_date": "2026-12-09T01:23:13.704Z",
+  "notes": "Study screens filled in and lit up: a living starfield with shooting stars behind Learn, glass panels, a Path rail and a This session rail with a glowing accuracy ring, a Learn dashboard (streak, stats, activity, due notes), and a Done screen with a ring, stat tiles, a constellation of the ideas you learned and a calibration chart.",
+  "pub_date": "2026-12-09T02:09:25.147Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODN5MTNRNXJWU0oxWStLb0ZIUmppbkJoMUZYWWZWL3JvdFhreWJ0SVM1TSsrOWFOaTE0UWF2dEVlR25OeFh4TVl1WlFPM1AvSFZvdXE4TFNyQ0FWaVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc5Mzg0CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2LjAKZzluQ2hwaHZCS2g2SE5nUXN2M05IRlNsSW1jaEU5UWQzdUpUUkptQ09kOFUzV0x2Q0Rld1VQQVArWmI3ak42enAwaEpHRy9JTW5vNFh4d0NQclFHQUE9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODRsU1BVRjduckIzd3pSa2VPMXBiNVMyNnJmVWtmbmR6azN0QkYweGV6c0p0cGVoMWo5RXB1WEJ4NnZ1SWdaWVlsK2k2bVJyQ25IQnFLbGM3cXVSTHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgyMTUwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2LjAKZys0SUVhTWEydnlHWCt2WU85K3dHaGFITTFBS1prdmg5S1llYjJqZWFTNFhRclliUzRmRzVsaEs3REREeDAwM3ppOW5oTDE3U3U3MWZRSkwxaGJCQ0E9PQo=",
       "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.16.0/Ovation.Studio_0.16.0_x64-setup.exe"
     }
   }
