@@ -1,11 +1,11 @@
 {
-  "version": "0.17.0",
-  "notes": "Subject stars sit in the middle of their clouds, much bigger, with the name on them; lighter clouds around child notes; right-click a note in the list to colour its subject; new Learn home with one-click topics from your notes.",
-  "pub_date": "2026-12-09T04:47:56.336Z",
+  "version": "0.18.0",
+  "notes": "Faster sky, editor and start-up. One Review queue with real spaced repetition (FSRS), offline. Interactive lessons for subjects that need them. Cleaner, livelier UI.",
+  "pub_date": "2026-12-09T09:12:43.118Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODlwTEZQd2JGWHZsWFFiZ3lFM3BvMlNreTJMNFRXM1hQc2xFVlVZT0JONmlSakpXQXc1eGVxYWlWSGxEdHd1RFpxWFhBYVlnb0ZqM2d4TmV0d0dXTXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkxNjcyCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE3LjAKdzI3TE9tekhHUmQ0eEJ4WE5NbzJDL2g2bDZucG5LUEJsYmpDK1lNVDBtMTBuRXZqcm55c283ckpjZXhFUFZxcUhGRE02MTN0QmswS0UwTy9UQXpyQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.17.0/Ovation.Studio_0.17.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODMyM0huckJiRWtlT1NEUkxOUkpjaVdEdFcyUFI5WE9BbkZ6b0VtNVdoVmNYZDlmWlhFRk4wRjZwbHJBVUZyUkQxN0txc0lpR1pkVVpUb01DdnV2cUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3NTYwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4xOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE4LjAKUVJyaE05QXJaYlV1dGFyanJmRHJLcGVVQitONjE1bU9qemZRQVZUbTlIallJUXpFbXNZUFlpZkEwOC9sMHpXL0hmWUwreHIwVmFBbUlqWW1Mck9wQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.18.0/Ovation.Studio_0.18.0_x64-setup.exe"
     }
   }
 }
