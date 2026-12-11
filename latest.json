@@ -1,11 +1,11 @@
 {
-  "version": "0.24.0",
-  "notes": "Learn home: the moon is replaced by a Today plan (daily points goal and your next study steps), and Activity is now a year-long graph where you can click any day to see its points; your best day is highlighted.",
-  "pub_date": "2026-12-11T20:23:43.875Z",
+  "version": "0.25.0",
+  "notes": "Faster everywhere: the app starts quicker, the sky pans and drags more smoothly with big vaults, opening and linking notes in large folders is much faster, and typing in long notes does less work.",
+  "pub_date": "2026-12-11T21:49:13.501Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODYxV0FzNllmcGxpZkhWcVhEenVnRXFtd2dUK3dqcCttMXBOdWVnMHRybDFROTB1TmQ4VGFPNmZaamxxZWNFVXpqTjZ1WEFLQXdadkh1VlBxQXAzYlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIwNjIzCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI0LjAKVE1oNnVDYjJZUWZ5UGt5TGFxNStEVmtaak9Od2tDcDNBUXUzNnNZSE9CenVreEJvQ2xTYkJ6eENYSm5oTHRqK21ublQvSGdOQ1dLWXB3bndHSXhVQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.24.0/Ovation.Studio_0.24.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODJOcG93eEFScURGY1loK2ROVU9FTnNkSk5YRkVXKzNZTFB5TW9uZ2VjMGI1ckhmTmQvSjBGbG43b0JTWmFsNWltT0RFNVA4bUtwRTJ5WHpWQS9nT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI1NzUzCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI1LjAKMzkxOG4rUHZ5V3BwUWVwckNDWTJoWGQ3M3JCYW1YRjN2b1MwR0xOZFV4Zi9jQ0cvRTFKV0hrZjhoTTBJdWo2SHdRQmVMaW1VRmhyY1BET3VGdEdZQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.25.0/Ovation.Studio_0.25.0_x64-setup.exe"
     }
   }
 }
