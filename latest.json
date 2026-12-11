@@ -1,11 +1,11 @@
 {
-  "version": "0.22.0",
-  "notes": "Far-off galaxies of every shape and colour across the sky, realistic comets (glowing head, curved dust tail, straight blue ion tail), and links drawn as white glass lines.",
-  "pub_date": "2026-12-10T17:50:27.418Z",
+  "version": "0.23.0",
+  "notes": "Learn home redesign: Teach, Practice and Course cards with clearer descriptions, and a moon you can spin and plant flags on to track topics.",
+  "pub_date": "2026-12-11T04:22:44.565Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODZ2L21OWTk2VlpuSHF5NDFwWWF1OWc4L2FiNFRFQlAyVzFJQkVqZ2hwbWtjTnpwZ1NtdmEyUEhXVjlBL3J5TkFpenk1L2ZiU2JVOUVjODh6cDhQaHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI0NjIwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIyLjAKaHhSWjVRT2NsYXJyb0s2cXZpWU5LbGpOM0RVRWszK29wamtTc0UrejRTV2F3eW85MkNPMy9jdXVSYllQTkFHSEZ5YUNGd2JIc1MzL0cwcGtnM2psQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.22.0/Ovation.Studio_0.22.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODhVcjUwOGU3SHRyNm05Nk13RW9rOGtIUXIyQVd5Tkt1MzJiWStNZGNXOWRheHJROTRCM3ZEZUNibTFaMWs5bURoNUJQeDdzMmZmQmFjb2JvVS9qSkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYyOTU3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIzLjAKL3V4OVE0NUdpRm1jQjhLOEl5eURUeUt2MHNBK0k3R2xzbUFacVFuSnc2ZGVReWVTWUREVGIweC9IMjdsWGs5amhMQXZnWkVpNWdDeldIdmp2VFRMQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.23.0/Ovation.Studio_0.23.0_x64-setup.exe"
     }
   }
 }
