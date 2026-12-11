@@ -1,11 +1,11 @@
 {
-  "version": "0.25.0",
-  "notes": "Faster everywhere: the app starts quicker, the sky pans and drags more smoothly with big vaults, opening and linking notes in large folders is much faster, and typing in long notes does less work.",
-  "pub_date": "2026-12-11T21:49:13.501Z",
+  "version": "0.25.1",
+  "notes": "Opening a big notes folder for the first time no longer freezes the sky: it lays out about 3x faster.",
+  "pub_date": "2026-12-11T22:20:42.189Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODJOcG93eEFScURGY1loK2ROVU9FTnNkSk5YRkVXKzNZTFB5TW9uZ2VjMGI1ckhmTmQvSjBGbG43b0JTWmFsNWltT0RFNVA4bUtwRTJ5WHpWQS9nT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI1NzUzCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI1LjAKMzkxOG4rUHZ5V3BwUWVwckNDWTJoWGQ3M3JCYW1YRjN2b1MwR0xOZFV4Zi9jQ0cvRTFKV0hrZjhoTTBJdWo2SHdRQmVMaW1VRmhyY1BET3VGdEdZQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.25.0/Ovation.Studio_0.25.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODlQeDIrT2phOUUzTjdwaUVyVTlnL3lFWUN3di9nVEs2Q0N2V2dvOGZLZHVzUE9XaHU1Z3ZZMFRCUFFQUHVqYlFha3kwUzNUUEx3N1d3dFV6bVp0N0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3NjQxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI1LjEKSUtVRXA1a3NEbm9IakRhc1EraGhCTjVjcEY1MXZDTU1WS2dMN3c4YU9DNTVRMktKVmpyVnhZN3RPOVo2VDVIRTdCTGY3V1lxb09pR21ZWU45M0J2Q2c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.25.1/Ovation.Studio_0.25.1_x64-setup.exe"
     }
   }
 }
