@@ -1,11 +1,11 @@
 {
-  "version": "0.26.0",
-  "notes": "Smoother UI: stats count up and lists ease in on Learn, progress rings, a confetti burst after a good session, a gliding highlight in the launcher and Settings, cleaner code blocks, and focus rings that are never cut off.",
-  "pub_date": "2026-12-12T21:52:15.757Z",
+  "version": "0.27.0",
+  "notes": "A livelier sky: the far galaxies now sit at different depths and all move (spirals turn, others breathe, tumble and drift), and the whole background drifts gently so near and far separate.",
+  "pub_date": "2026-12-12T22:49:12.714Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODNHMXFtRDl1eU93M0dweEI2NUhwUmp1SkNCRmRUY1dpdGYvNVlxQmJLRytDOGE1ZFBtUXFQREZqdmJDSVdrZDRqQVJkSXlrR0pPWGJ6NVc1dXE5MndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTEyMzM0CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI2LjAKM2U4UU1sWVJrcExYVUJVendFZWtBMFhhM200UnJ3MUlwbUx6Z1Q5aFFSbk9BOERVR3pxZ1Zuc0FoWnJBYjZVbTJ3bTZLOGN3NjVuWW95bUxPRW9iQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.26.0/Ovation.Studio_0.26.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOHh1WXdBd1FmUkZENXRhcXd3RXhUc0o1MytSbmFoUVpUKytwZHhBaDBnQnBqM3UrVm1ja1BZSG13cFNDTFVtYVpJS3hwZEtVSlRhMm1OTkZ6UEtkb0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE1NzUxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjAKWFRUaC9vUFBnNHV3Ym13OSsxcEdQcm9nMnpXL0YyaDBqRG1MdGk1d095c1QzZlpxM0FheUswU2NwbGdmZ1p6dHpIdWJwUzhXUUFEUllNQldVaElOQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.27.0/Ovation.Studio_0.27.0_x64-setup.exe"
     }
   }
 }
