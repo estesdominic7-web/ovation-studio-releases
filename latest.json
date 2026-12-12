@@ -1,11 +1,11 @@
 {
-  "version": "0.27.0",
-  "notes": "A livelier sky: the far galaxies now sit at different depths and all move (spirals turn, others breathe, tumble and drift), and the whole background drifts gently so near and far separate.",
-  "pub_date": "2026-12-12T22:49:12.714Z",
+  "version": "0.27.1",
+  "notes": "Sleeker sky: the chunky flying comets are now thin, natural meteors that flare and burn out, much less often, plus a rare faint comet drifting far off.",
+  "pub_date": "2026-12-12T22:58:50.657Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOHh1WXdBd1FmUkZENXRhcXd3RXhUc0o1MytSbmFoUVpUKytwZHhBaDBnQnBqM3UrVm1ja1BZSG13cFNDTFVtYVpJS3hwZEtVSlRhMm1OTkZ6UEtkb0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE1NzUxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjAKWFRUaC9vUFBnNHV3Ym13OSsxcEdQcm9nMnpXL0YyaDBqRG1MdGk1d095c1QzZlpxM0FheUswU2NwbGdmZ1p6dHpIdWJwUzhXUUFEUllNQldVaElOQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.27.0/Ovation.Studio_0.27.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOCtTV3NRVXN4b1dyVWQ4V1NPOFZoSEhNUy9BbmhZMnUwdmFDK2RnYkE4bUhLTThiKzBLSVN3d0l3R3NJd0pYaUpnU1VJSDdzSjVNNUVRbnIvN0k0bWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE2MzMwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjEKMlF5SVR6YTBCV3l4WWdVaU01bjNGTVFlN3oraTQ1N3lRMWlIYlIzazU1MU1YbGovVDVobUFSTU9OQzdoWmRPVDluS2YvVFBUMVdYTUpzQW5pVG9rRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.27.1/Ovation.Studio_0.27.1_x64-setup.exe"
     }
   }
 }
