@@ -1,11 +1,11 @@
 {
-  "version": "0.27.3",
-  "notes": "Your Claude and image keys are now kept in the Windows credential store, encrypted, instead of plain app storage (moved automatically). In Learn, Back always works while Claude is replying.",
-  "pub_date": "2026-12-13T01:21:17.731Z",
+  "version": "0.28.0",
+  "notes": "The far galaxies behind the sky are repainted with the same detailed streaks as the big spiral: crisp spirals, barred spirals, rings and edge-on discs, soft elliptical glows and clumpy irregulars.",
+  "pub_date": "2026-12-13T01:36:37.463Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODB1VTZER2VITldKT0xLV2pDcC9YL3VFUnllc0h6MVpxbUU4azk4OEV6Um0ycENmOEg0ME5ybWZWa1cyWXM3eDJRUTlDRUVLaDFRL2dTR2VFam9lbndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI0ODc3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjMKQU9veHE0a216R25JaXBIUDdUci9pL0dhN3ZaZU56a3UrVTJBV1MvV2ZueFd3MHZGZTZYQUFhMnJobUFkSFZCUENUUWJYU25Vb0cwRmkrL05aVWdsQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.27.3/Ovation.Studio_0.27.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODVUcWpmZkl0TUhYK0JXZUxlODZEWENrbkp1K2xnWU9UYmxUcUVyVmRBYitFNjlLQlVKU05IWmhGUkx3OG9TN1ZSenV6WGlnVVliSkkvQURFbHl4Y2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI1Nzk3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI4LjAKMExYaDA1NmRPelZFUE9jMi9pLzdNQmV6NENwWmRHM0l5ckdOVWR3aVZ6UkR3NlB2V3o0Z1pHV013a2NLSEpZdEE0TWMrZlY1ekpBTDZReU5vUkVNQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.28.0/Ovation.Studio_0.28.0_x64-setup.exe"
     }
   }
 }
