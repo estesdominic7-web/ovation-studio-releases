@@ -1,11 +1,11 @@
 {
-  "version": "0.27.2",
-  "notes": "Fixes: opening an image is safe with any file name; deleted images go to the Recycle Bin; study tools no longer write into code blocks; fill-in answers keep minus signs and accept decimal commas; Review keeps a card if saving fails; Memorise no longer repeats lines; big skies open without freezing.",
-  "pub_date": "2026-12-13T00:27:36.921Z",
+  "version": "0.27.3",
+  "notes": "Your Claude and image keys are now kept in the Windows credential store, encrypted, instead of plain app storage (moved automatically). In Learn, Back always works while Claude is replying.",
+  "pub_date": "2026-12-13T01:21:17.731Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOCsvMEU1dkZ5b0JpdlVIanpmRzN0c0c2N2VZRURGUE4zdHJ1RFk1ZXI3THVrUkpQMldTTjhQM1hBK3FBZ2l0UzZzWEVTbDk2Rm1LZnBHYUJjeit2VVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIxNjU2CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNy4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjIKSzBxaUt5TU9saHd2dVgrbEFaK3RlSitsSi9HMUhWZFlEOFFYcXQyd1htV0RyRml4cVBTSXk2NTBCSHN5Q0dPZmJJYkhxbGVGSTVYUGRtb0d4MEw5REE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.27.2/Ovation.Studio_0.27.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODB1VTZER2VITldKT0xLV2pDcC9YL3VFUnllc0h6MVpxbUU4azk4OEV6Um0ycENmOEg0ME5ybWZWa1cyWXM3eDJRUTlDRUVLaDFRL2dTR2VFam9lbndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI0ODc3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yNy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjMKQU9veHE0a216R25JaXBIUDdUci9pL0dhN3ZaZU56a3UrVTJBV1MvV2ZueFd3MHZGZTZYQUFhMnJobUFkSFZCUENUUWJYU25Vb0cwRmkrL05aVWdsQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.27.3/Ovation.Studio_0.27.3_x64-setup.exe"
     }
   }
 }
