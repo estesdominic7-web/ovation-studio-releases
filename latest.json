@@ -1,11 +1,11 @@
 {
-  "version": "0.28.0",
-  "notes": "The far galaxies behind the sky are repainted with the same detailed streaks as the big spiral: crisp spirals, barred spirals, rings and edge-on discs, soft elliptical glows and clumpy irregulars.",
-  "pub_date": "2026-12-13T01:36:37.463Z",
+  "version": "0.29.0",
+  "notes": "Far galaxies are spread out in a cleaner, balanced layout. Clicking into a subject hides its big name and all the clouds; click outside it or on another subject to leave.",
+  "pub_date": "2026-12-13T01:46:31.597Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODVUcWpmZkl0TUhYK0JXZUxlODZEWENrbkp1K2xnWU9UYmxUcUVyVmRBYitFNjlLQlVKU05IWmhGUkx3OG9TN1ZSenV6WGlnVVliSkkvQURFbHl4Y2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI1Nzk3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI4LjAKMExYaDA1NmRPelZFUE9jMi9pLzdNQmV6NENwWmRHM0l5ckdOVWR3aVZ6UkR3NlB2V3o0Z1pHV013a2NLSEpZdEE0TWMrZlY1ekpBTDZReU5vUkVNQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.28.0/Ovation.Studio_0.28.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODZ4cFhPQnlZYnloZlJ5N0JMNHFROHBRSGJSN0Y3QVRlVS8za2Z5Mi9EeDVVL1NJeW91N1VTcGZmYWJMYjVpYmk1YnlsaHQ5bG5JdVV5Y3UvTmJaTFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI2MzkxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI5LjAKaHBsUkdGb0xyeDZzUS9mSjZMRjlJYnNQZDNBSEJrQkYxMEFxVmVENFIzeUZ2NWVsQXM0L2pvWlBaMFdWOWFubnNyNEttNm42bkdOTTBndlBoclRxQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.29.0/Ovation.Studio_0.29.0_x64-setup.exe"
     }
   }
 }
