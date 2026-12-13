@@ -1,11 +1,11 @@
 {
-  "version": "0.31.2",
-  "notes": "Clicking out of a cloud, double-clicking empty sky, and Fit all stars now zoom back smoothly. Reduce motion keeps them instant.",
-  "pub_date": "2026-12-13T03:47:17.691Z",
+  "version": "0.32.0",
+  "notes": "Tabs now sit along the bottom of the window in place of the status bar. Backlinks, properties, mastery, pin, history and Live Preview/Source are in the launcher (Ctrl+P).",
+  "pub_date": "2026-12-13T03:57:53.238Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODluT3B0VjYwbmI0OCtXNzI0TlpsdTY1ZVhRdFdsRTUwVU1EMVJ4M0pzSkZYTFJtKzZtdVVQb3ExWFRhY1FWdEZUSENPNjY3Y2N2SmYwNzJaUjVUSWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMzNjM3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMxLjIKZEQ2K09TYWVKc010OWZpZTZKaS9FbHdmQnliQ0p4QTRjTnRzUThzQVE2U2d1MVNvbmI1d0lXeWYrRHkwczg3QVJjRStIZVpwb2hRK0VHc3NDaVdVQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.31.2/Ovation.Studio_0.31.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODBVZWdYUEdoUGVGWjY0TmdrQ1A2VWVBdVRKMUNiNGNFTHFNd3prajNJRkM5WWMvZmwzRlRzME5iTTI0N3NTS1BGV0VxaUhabzZJRzczTjdBTnhpaVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM0MjcyCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMyLjAKc0o4c3I1YnpFanlGKzdQSmhiQjRsVXJseSs5cWFlV21UOXozMUdGUEVqTEYwcUp2OFhPT09RT1lKRlR3MHloVUZGS2lwTkhiVktkZWN0WjZLZ3hsQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.32.0/Ovation.Studio_0.32.0_x64-setup.exe"
     }
   }
 }
