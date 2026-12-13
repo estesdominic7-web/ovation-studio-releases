@@ -1,11 +1,11 @@
 {
-  "version": "0.31.0",
-  "notes": "Right-click a note to open it in a new tab, copy its link, duplicate it, or delete it. Subject colors remain available. Deleting a different note preserves pending edits.",
-  "pub_date": "2026-12-13T03:40:25.206Z",
+  "version": "0.31.1",
+  "notes": "Keep node colors consistent when switching themes, accents, or light and dark modes. Includes the new right-click note menu.",
+  "pub_date": "2026-12-13T03:43:20.126Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOCtIRExxVDUzbHRQeWQ5azBwR3J6d05uSjZ2L3NzYkdhVXBibFdVTE9KaVJFOUR5Y2FsRGxsUEgyQ0luaS9OQnJUWXpjcFdyL3dxN1FhV04xYURuNEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMzMjI0CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMxLjAKREtkc25kY2JwY2lHdFZJUDErM2E0akxCcG81ZHJIcnNqN1ExUlpWTTdNL2p2ZGhVdFh6Y1hrYWF3b0V2aXUzT3pydjNPc0E5N2ZBeVpxcElBb3I5QWc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.31.0/Ovation.Studio_0.31.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODZoM0FwOWYvWWNNNHlsSHVaQ01OWUV1elVvV1RXLzl2a1VJUjUwaGpnUlh1YURmQ0FrVkd6N01yMGErTEllOTlPc3lZb2pjNUdvdnBIVHlXcHhxTHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMzMzk5CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMxLjEKcHIrWGdxUGR1V0d4MnVFTFR6L2x0d0pKbmN3V014emE1VVhHQTdhWDN1VWkxellOcjBqZWY0M0l0VmV3ckUyNy9rUlp6aWhWdnNlaFlMOWd3VGRYQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.31.1/Ovation.Studio_0.31.1_x64-setup.exe"
     }
   }
 }
