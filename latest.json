@@ -1,11 +1,11 @@
 {
-  "version": "0.33.3",
-  "notes": "No more comets or shooting stars in the sky background.",
-  "pub_date": "2026-12-13T05:05:58.551Z",
+  "version": "0.34.0",
+  "notes": "Pasted pictures look sharp and no longer leave a line beside them. New: right-click a picture > Enhance quality.",
+  "pub_date": "2026-12-13T15:27:06.926Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODl0TER2aUErRzA1a0Zxck9BNVIwMFVNT1YrbnRod21HaDlrcEo0NWRMWFJNbnd0TURNL1U1L1RveVpuYW1hUFRnd3NzdkRvb1kwSFExbkQzOE5LOFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM4MzU4CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zMy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMzLjMKWG9OdExZd0hvcmFqY21rb0d2WHRZVVdkeGtDWW50L25HajFOM1VjR2tScmNpSzFWZUlYaGtTOXQ2aEtscC9LcWg5blZWbUczaHZnQXhYdWgyTlJOQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.33.3/Ovation.Studio_0.33.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOHlWR3FnNjhUQW82TWR5cEp0ajljUUdIeGoyQzhGOFAvaEl4ZjBnSEJkbFJmcFQvREJUc0xlMGw5K3c0RVpXU0lFSjdscDVSODJ1RXZZbUowZldJQUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc1NjI2CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM0LjAKUFROSEk2N011amhWUUdicFZKK1g4dnQ0M0MwVUlYMktIcHRVR3AyZzhqbDVKbGxFTzljUmI0MXdQNXVPQjZPZ2l6V1dja0U0dkJUa01CMmd4c2xuQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.34.0/Ovation.Studio_0.34.0_x64-setup.exe"
     }
   }
 }
