@@ -1,11 +1,11 @@
 {
-  "version": "0.29.1",
-  "notes": "Subject names are cleaner: no dark outline, slightly see-through.",
-  "pub_date": "2026-12-13T02:18:10.779Z",
+  "version": "0.29.2",
+  "notes": "Subject names have a faint soft shadow and tighter letter spacing.",
+  "pub_date": "2026-12-13T02:23:51.642Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODFteHFmL0dsSkh3VjJieGlxcXRtYVBoajlROExwazNQMWl0bmpYZVZpWFhNRDd5M2ZoRnZ4S2tEQ3ZIQTFYSndSYThIaXNZdnZhYXh2WkVhMFpLNEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI4MjkwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI5LjEKQXVYb1N3ME8wcjliMVlMNjdicHM5aDZrczNQcU00VGtVZHF0NUM2cGVsdFJwUnd4UUVkMFlJM3pwYk10Z0FSVDNwdEM5dkxrL0Rva3g5TDFBM3JGQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.29.1/Ovation.Studio_0.29.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODdEbDhtdFdrUW9abEJvbXZ2NytXdGVWVXJJLzFCMzBXcU9xMFZTaXpxSkdyZXdPUU5FSkpKcEdHaEppdlFEZ3BBS0srenp0RzFoWTF5QWx4THkyeVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI4NjMxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI5LjIKZ0wvcDJrWTZYUjI2U2o1OUZyeUJHWU5PYmV0VWRSYi9KaVR3ZFViT0ErY1J2TEpsd1dua0d2dnZkSDBnckwzNTVLQ0dNdDNoQTladVIrbHF6U1Z3RHc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.29.2/Ovation.Studio_0.29.2_x64-setup.exe"
     }
   }
 }
