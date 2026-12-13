@@ -1,11 +1,11 @@
 {
-  "version": "0.29.0",
-  "notes": "Far galaxies are spread out in a cleaner, balanced layout. Clicking into a subject hides its big name and all the clouds; click outside it or on another subject to leave.",
-  "pub_date": "2026-12-13T01:46:31.597Z",
+  "version": "0.29.1",
+  "notes": "Subject names are cleaner: no dark outline, slightly see-through.",
+  "pub_date": "2026-12-13T02:18:10.779Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODZ4cFhPQnlZYnloZlJ5N0JMNHFROHBRSGJSN0Y3QVRlVS8za2Z5Mi9EeDVVL1NJeW91N1VTcGZmYWJMYjVpYmk1YnlsaHQ5bG5JdVV5Y3UvTmJaTFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI2MzkxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI5LjAKaHBsUkdGb0xyeDZzUS9mSjZMRjlJYnNQZDNBSEJrQkYxMEFxVmVENFIzeUZ2NWVsQXM0L2pvWlBaMFdWOWFubnNyNEttNm42bkdOTTBndlBoclRxQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.29.0/Ovation.Studio_0.29.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODFteHFmL0dsSkh3VjJieGlxcXRtYVBoajlROExwazNQMWl0bmpYZVZpWFhNRDd5M2ZoRnZ4S2tEQ3ZIQTFYSndSYThIaXNZdnZhYXh2WkVhMFpLNEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI4MjkwCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI5LjEKQXVYb1N3ME8wcjliMVlMNjdicHM5aDZrczNQcU00VGtVZHF0NUM2cGVsdFJwUnd4UUVkMFlJM3pwYk10Z0FSVDNwdEM5dkxrL0Rva3g5TDFBM3JGQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.29.1/Ovation.Studio_0.29.1_x64-setup.exe"
     }
   }
 }
