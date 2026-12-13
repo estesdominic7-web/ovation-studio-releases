@@ -1,11 +1,11 @@
 {
-  "version": "0.29.4",
-  "notes": "Smooth zooming into and out of subjects: the big galaxy is no longer rebuilt during the zoom.",
-  "pub_date": "2026-12-13T02:48:28.107Z",
+  "version": "0.29.5",
+  "notes": "Clearer nested notes and selection in the sidebar, plus aligned icons, stronger contrast and visible keyboard focus in the quick switcher.",
+  "pub_date": "2026-12-13T02:58:39.847Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOC9kRzVnMmhjMm8weFg2YTZOTlU4alV4dVg0eU1jL0k5bFQ1Y0FCZ0NOMUtYajF6Vnk5bXZ4VjFyZjVJbG0zREFzaWova21QUVNDazVFNjNxR25ZOUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMwMTA3CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI5LjQKNmhRSUE5QWtZTVJ0ZTVraFJJR2huYmMxU2VZNmZheXNOU1NCUy9hTXVMREMyRjFpTmFDU3hDUW5tZWczOXV0K1BtQTE3eGJNZVJqUnQvR1FEV25pQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.29.4/Ovation.Studio_0.29.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODczaFFOUEw2N0xacnFmZ0xwM2c2dnROSkFzNkc3Rnc4aHdLUHlwMU9nNURTczJBUzZYc1BIVGdSbGNJakJRaWFIT0FRejhuQXlWRGhBdEp0b212SEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMwNzE5CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4yOS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI5LjUKcW5xU3ZpQ3JvemhoSmhKNTVITEZkekd1NXdraFM3b2YvQ2pMMEZoeS91a2ZUeXRHdkpBVGg3WnVZOU54V0VrYmZyOHprMjg3TE5Jczk1VVExU29xQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.29.5/Ovation.Studio_0.29.5_x64-setup.exe"
     }
   }
 }
