@@ -1,11 +1,11 @@
 {
-  "version": "0.36.0",
-  "notes": "Spelling like Word: misspelled words get a red wavy underline; right-click one for suggestions, Ignore All or Add to Dictionary. Uses Windows' own spell checker. No grammar checking.",
-  "pub_date": "2026-12-14T01:09:11.378Z",
+  "version": "0.37.0",
+  "notes": "A deeper night sky with fine constellation lines, crisp stars, clearer names and softer pink and purple spiral galaxies.",
+  "pub_date": "2026-12-14T01:30:42.174Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOOHpYMnlONHROalJPUTJGMS9RZkc4VUZjSDFUQmtxQ2N1TDh6cXQ5VW14MGtZNFZFVXE3T1BCM3VGanhxd0RiQnQ5d2ZrQ245c1ovd0hxWFpwUnhPY3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEwNTUxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM2LjAKTnJMRFVSeUFsbE5WN01saHgwbjhONXBBU2R6cGYwZlZPanFsVlVJc3VwdGVmbW82cmJVTWhSS2NCQjFkRlNRd1hDMVRDSmpqZG1Bb0NSNWNQcS9IQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.36.0/Ovation.Studio_0.36.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODAycm4walJPcm1TSE1iRmZObWxXcm5MQTQ1c3ZXajNvTU1DZW9GakwxREhlRTdMRThjV3kxai9SeFpFYlN3RVphZXh3WDA2TzNyZDJaNjZydlk2SGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjExODQxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM3LjAKMElPZ1h5bGY3ZnJEYWxOZFZuUm1FMURwNXdEWmM3K2UxK0lHcWEzbHllVFRpL05FQ0h0OWtpL295ODJ3YkZKV29TdHZjRmk0RjBjcWdGeVJuWnBRQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.37.0/Ovation.Studio_0.37.0_x64-setup.exe"
     }
   }
 }
