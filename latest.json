@@ -1,11 +1,11 @@
 {
-  "version": "0.37.0",
-  "notes": "A deeper night sky with fine constellation lines, crisp stars, clearer names and softer pink and purple spiral galaxies.",
-  "pub_date": "2026-12-14T01:30:42.174Z",
+  "version": "0.37.1",
+  "notes": "Clearer spiral arms on small and tilted galaxies, a filled-in purple spiral and softer centers for orange and gold galaxies.",
+  "pub_date": "2026-12-14T01:36:39.848Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODAycm4walJPcm1TSE1iRmZObWxXcm5MQTQ1c3ZXajNvTU1DZW9GakwxREhlRTdMRThjV3kxai9SeFpFYlN3RVphZXh3WDA2TzNyZDJaNjZydlk2SGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjExODQxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM3LjAKMElPZ1h5bGY3ZnJEYWxOZFZuUm1FMURwNXdEWmM3K2UxK0lHcWEzbHllVFRpL05FQ0h0OWtpL295ODJ3YkZKV29TdHZjRmk0RjBjcWdGeVJuWnBRQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.37.0/Ovation.Studio_0.37.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODZYeFROcDdhd3NXa08vMnIxUFZ1S3pxY09xL0N6WDhvU3NtTU5NVmY0bVFEcTNBVFhHUERMbEc5UG5qL3BkYkNSVm1SRkZtNmg1ekJzQ3ZRWFlGWXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyMTk5CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zNy4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM3LjEKOFllTkNidDh2dUt0VGRaU3NUQXpodVFudTU1OWY1T1BRY2YreEFVV1d2MEpnNVJ4bGpGUTFWV0NVZGd5bXlvK2gyZUZBYSs3ZWZBa0ZFbTZtNjN4Q2c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.37.1/Ovation.Studio_0.37.1_x64-setup.exe"
     }
   }
 }
