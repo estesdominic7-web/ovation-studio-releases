@@ -1,11 +1,11 @@
 {
-  "version": "0.38.0",
-  "notes": "The constellation sky now has two slowly rotating star clusters with twinkling stars and a black hole with a flowing, gravitationally lensed disk. Reduce Motion keeps the sky still.",
-  "pub_date": "2026-12-14T01:47:59.544Z",
+  "version": "0.38.1",
+  "notes": "Bug fixes and speed-ups: fixed a browser-save race that could overwrite a note, tabs and scroll landing on the wrong note, pins lost after a title change, study chat and review edge cases, and Reduce motion not restarting the sky. Dragging stars and panning a large sky are faster.",
+  "pub_date": "2026-12-15T04:56:32.322Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODcybTlSbXNWcHFFenVIdUlYOEUrakFOaWhpbjJVUWswaWtxT2lJdEZ3TkROV2JkYUwzRW9ld0NwY25LVGE4NTI3S0xrVlN6Yk1Cd01hdVdsQ2RtNXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyODc5CWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zOC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM4LjAKalZEL2t6NUJpZm1tOTFTV3FCQ3NnQjdQc0JHczlIWXl4SDNKc2x0YkVPcXNLSmRuelRhY2g5Nm14OTJVUzAvSks1TDl1ZDA5ZHg1U1dobDRYRjh3Q3c9PQo=",
-      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.38.0/Ovation.Studio_0.38.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWV3LzZoU1JOODN3Rnc1MVBVelRDc1UzTFV2SlZDY3hEZUE1UVJZMm9Td1RRb0dOU2RJbWJ5MnNZRzgxY3hPb1UzRGU4b0J2NExTRGtEZFFXeHd3d2k1TUs2azJGeGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzEwNTkxCWZpbGU6T3ZhdGlvbiBTdHVkaW9fMC4zOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM4LjEKZS83K0M4VFpqMHoxbHI3U3BaTE9yMlRwbHp1YWx1R2lZNkdWQ0p3NDZ2ajh1eXdFMnNhQzNlejNhQW5NRnVzcXhxaGV1MXJHNUFQNnhxSkxrTzhVQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/estesdominic7-web/ovation-studio-releases/main/v0.38.1/Ovation.Studio_0.38.1_x64-setup.exe"
     }
   }
 }
